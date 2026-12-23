@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fbfaf6" />
+    <title>Contact · Library Angel</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/angel/skin.css" />
+    <link rel="stylesheet" href="/angel/info.css" />
+    <script defer src="/ui/contact.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="/" aria-label="Library Angel home"
+        ><img src="/angel/Library-Angel-Horizontal.svg" alt="Library Angel"
+      /></a>
+      <nav aria-label="Information">
+        <a href="/contact" aria-current="page">Contact</a>
+        <a href="/terms">Terms</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+    </header>
+    <main class="contact">
+      <section>
+        <h1>Get in touch</h1>
+        <p>Ask us about your shelf, report a book we misidentified or make a privacy request.</p>
+        <p><a href="mailto:contact@libraryangel.com">contact@libraryangel.com</a></p>
+        <form id="contact" method="post" action="/api/contact" hidden>
+          <label>
+            Your email
+            <input name="email" type="email" autocomplete="email" maxlength="254" required />
+          </label>
+          <label
+            >Message
+            <textarea
+              name="message"
+              rows="5"
+              maxlength="2000"
+              required
+              aria-describedby="care"
+            ></textarea>
+          </label>
+          <label hidden>Website<input name="website" autocomplete="off" tabindex="-1" /></label>
+          <p class="care" id="care">
+            Please use an adult’s email. Leave out children’s personal details, sign-in codes and
+            API keys.
+          </p>
+          <button class="solid" type="submit">Send message</button>
+        </form>
+        <p id="result" role="status" tabindex="-1"></p>
+        <p id="online" hidden>
+          <a href="https://libraryangel.com/contact">Open the contact form on libraryangel.com</a>
+        </p>
+        <noscript><p>Enable JavaScript to use the contact form.</p></noscript>
+      </section>
+      <img
+        class="reader"
+        src="/angel/window-seat-960.webp"
+        srcset="/angel/window-seat-960.webp 960w, /angel/window-seat-1586.webp 1586w"
+        sizes="(max-width: 800px) 88vw, 42vw"
+        alt="A girl watches a ladybug cross her book beside a train window."
+      />
+    </main>
+  </body>
+</html>

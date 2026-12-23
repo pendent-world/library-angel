@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="referrer" content="same-origin" />
+    <meta name="theme-color" content="#fbfaf6" />
+    <title>Library Angel</title>
+    <meta
+      name="description"
+      content="Turn a photo of your child’s bookshelf into a map of stories to explore together."
+    />
+    <link rel="preload" href="/angel/nunito.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/map/style.css" />
+    <link rel="stylesheet" href="/map/hex.css" />
+    <link rel="stylesheet" href="/ui/preview.css" />
+    <link rel="stylesheet" href="/angel/skin.css" />
+    <script defer src="/ui/app.js"></script>
+    <script defer src="/ui/review.js"></script>
+    <script defer src="/ui/angel.js"></script>
+    <script defer src="/angel/jackets.js"></script>
+    <script defer src="/map/hex-art.js"></script>
+    <script defer src="/ui/share-card.js"></script>
+    <script defer src="/ui/map.js"></script>
+    <script defer src="/ui/photos.js"></script>
+    <link rel="icon" href="/mark.svg?v=angel" />
+  </head>
+  <body>
+    <header id="bar" hidden>
+      <div class="brandArea">
+        <button type="button" id="brandButton" class="world" disabled>
+          <img src="/angel/Heart.svg" width="38" height="38" alt="" />
+          <span class="brandText">
+            <span>Library Angel</span>
+            <span id="wordmark"></span>
+          </span>
+        </button>
+      </div>
+      <nav id="tabs" aria-label="Sections">
+        <a href="#map">Map</a><a href="#review">Slop Meter</a>
+      </nav>
+      <div id="tools">
+        <button
+          data-act="search"
+          class="round"
+          aria-label="Search"
+          title="Find a concept or book"
+        ></button
+        ><button class="solid" data-act="add">+ Add photos</button>
+      </div>
+    </header>
+    <main id="page" tabindex="-1" class="boot">
+      <div role="status">
+        <img src="/angel/Heart.svg" width="54" height="54" alt="Loading Library Angel…" />
+      </div>
+    </main>
+    <footer id="siteFooter">
+      <nav aria-label="Information">
+        <a href="/contact">Contact</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="https://github.com/pendent-world/library-angel" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </footer>
+    <dialog id="modal" aria-labelledby="dlgTitle"></dialog>
+    <input
+      type="file"
+      id="files"
+      accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif"
+      multiple
+      hidden
+    />
+    <input type="file" id="camera" accept="image/*" capture="environment" hidden />
+    <input type="file" id="restore" accept=".json" hidden />
+    <div id="notice" role="status" hidden></div>
+  </body>
+</html>
